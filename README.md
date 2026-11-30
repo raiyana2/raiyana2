@@ -26,32 +26,32 @@
 
 
 ## 🔥 Projects
+
 <div align="center">
     <p>
         <a href="https://github.com/cmput301-w25/Sentio-The-Ultimate-Mood-Tracking-App">
-            <img align="center" width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=cmput301-w25&repo=Sentio-The-Ultimate-Mood-Tracking-App&theme=codeSTACKr&border_color=FFFFFF&border_radius=10&v=2" />
+            <img align="center" width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=cmput301-w25&repo=Sentio-The-Ultimate-Mood-Tracking-App&theme=codeSTACKr&title_color=FFAB91&border_color=FFFFFF&border_radius=10&v=2" />
         </a>
         <a href="https://github.com/raiyana2/My-Distributed-Social-Network">
-            <img align="center" width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=raiyana2&repo=My-Distributed-Social-Network&theme=holi&border_radius=10&v=2" />
+            <img align="center" width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=raiyana2&repo=My-Distributed-Social-Network&theme=holi&title_color=C084FC&border_radius=10&v=2" />
         </a>
     </p>
     <p>
         <a href="https://github.com/raiyana2/CPP-2D-Game-Engine">
-            <img align="center" width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=raiyana2&repo=CPP-2D-Game-Engine&theme=holi&border_radius=10&v=2" />
+            <img align="center" width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=raiyana2&repo=CPP-2D-Game-Engine&theme=holi&title_color=C084FC&border_radius=10&v=2" />
         </a>
         <a href="https://github.com/raiyana2/mural-carwash-smart-monitor">
-            <img align="center" width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=raiyana2&repo=mural-carwash-smart-monitor&theme=codeSTACKr&border_color=FFFFFF&border_radius=10&v=2" />
+            <img align="center" width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=raiyana2&repo=mural-carwash-smart-monitor&theme=codeSTACKr&title_color=FFAB91&border_color=FFFFFF&border_radius=10&v=2" />
         </a>
     </p>
-
-<p>
-    <a href="https://github.com/raiyana2/My-Pokedex">
-        <img align="center" width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=raiyana2&repo=My-Pokedex&theme=codeSTACKr&border_color=FFFFFF&border_radius=10&v=2" />
-    </a>
-    <a href="https://github.com/SAPAA-Dev/W26Project-SAPAA-Dev-Team">
-        <img align="center" width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=SAPAA-Dev&repo=W26Project-SAPAA-Dev-Team&theme=holi&border_radius=10&v=2" />
-    </a>
-</p>
+    <p>
+        <a href="https://github.com/raiyana2/My-Pokedex">
+            <img align="center" width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=raiyana2&repo=My-Pokedex&theme=codeSTACKr&title_color=FFAB91&border_color=FFFFFF&border_radius=10&v=2" />
+        </a>
+        <a href="https://github.com/SAPAA-Dev/W26Project-SAPAA-Dev-Team">
+            <img align="center" width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=SAPAA-Dev&repo=W26Project-SAPAA-Dev-Team&theme=holi&title_color=C084FC&border_radius=10&v=2" />
+        </a>
+    </p>
 </div>
 
 
