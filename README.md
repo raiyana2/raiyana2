@@ -73,12 +73,16 @@
 
 
 
-# 📊 GitHub Stats:
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=raiyana2&show_icons=true&theme=radical&hide_border=true"/>
-  <img src="https://streak-stats.demolab.com?user=raiyana2&theme=radical&hide_border=true"/>
-</p>
+## ✨ GitHub Stats
 
+<div align="center">
+    <a href="https://github.com/raiyana2">
+        <img align="center" src="https://github-readme-stats.vercel.app/api?username=raiyana2&show_icons=true&theme=radical&hide_border=false&border_color=FFFFFF&border_radius=10" height="150"/>
+    </a>
+    <a href="https://github.com/raiyana2">
+        <img align="center" src="https://streak-stats.demolab.com?user=raiyana2&theme=radical&hide_border=false&border=FFFFFF&border_radius=10" height="150"/>
+    </a>
+</div>
 
 ### ✍️ Random Dev Quote
 <p align="center">
