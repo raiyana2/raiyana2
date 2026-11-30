@@ -29,21 +29,22 @@
 <div align="center">
     <p>
         <a href="https://github.com/cmput301-w25/Sentio-The-Ultimate-Mood-Tracking-App">
-            <img align="center" width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=cmput301-w25&repo=Sentio-The-Ultimate-Mood-Tracking-App&theme=codeSTACKr&border_color=FFFFFF&border_radius=10" />
+            <img align="center" width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=cmput301-w25&repo=Sentio-The-Ultimate-Mood-Tracking-App&theme=codeSTACKr&border_color=FFFFFF&border_radius=10&v=2" />
         </a>
         <a href="https://github.com/raiyana2/My-Distributed-Social-Network">
-            <img align="center" width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=raiyana2&repo=My-Distributed-Social-Network&theme=holi&border_radius=10" />
+            <img align="center" width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=raiyana2&repo=My-Distributed-Social-Network&theme=holi&border_radius=10&v=2" />
         </a>
     </p>
     <p>
         <a href="https://github.com/raiyana2/CPP-2D-Game-Engine">
-            <img align="center" width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=raiyana2&repo=CPP-2D-Game-Engine&theme=holi&border_radius=10" />
+            <img align="center" width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=raiyana2&repo=CPP-2D-Game-Engine&theme=holi&border_radius=10&v=2" />
         </a>
         <a href="https://github.com/raiyana2/My-Pokedex">
-            <img align="center" width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=raiyana2&repo=My-Pokedex&theme=codeSTACKr&border_color=FFFFFF&border_radius=10" />
+            <img align="center" width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=raiyana2&repo=My-Pokedex&theme=codeSTACKr&border_color=FFFFFF&border_radius=10&v=2" />
         </a>
     </p>
 </div>
+
 
 ## 🌐 Connect With Me:
 <p align="center">
