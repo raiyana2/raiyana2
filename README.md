@@ -5,7 +5,7 @@
 
 <!-- TYPING ANIMATION -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=500&size=22&pause=800&color=F75C7E&center=true&vCenter=true&width=600&lines=Previous+Intern+@+ATB+Financial;Full+Stack+Developer;3rd+year+Computer+Science+Student;Building+cool+things+;Open+to+Internships+and+co-ops" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=500&size=22&pause=800&color=F75C7E&center=true&vCenter=true&width=600&lines=SWE+Intern+@+TD;Previous+Intern+@+ATB+Financial;Full+Stack+Developer;4th+year+Computer+Science+Student;Building+cool+things+;Open+to+Internships+and+co-ops" />
 </p>
 
 
@@ -15,8 +15,8 @@
 </h2>
 
 <p>
-  💼 Prev Intern @ ATB Financial <br>
-  🎓 3rd year Computer Science student @ University of Alberta <br>
+  💼 SWE Intern @ TD. Prev Intern @ ATB Financial <br>
+  🎓 4th year Computer Science student @ University of Alberta <br>
   🚀 Interested in <b>Full Stack, Backend & SWE roles</b> <br>
   👩‍🍳 Love experimenting with new recipes in my free time
 </p>
